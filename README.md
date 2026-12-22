@@ -24,7 +24,7 @@ The script downloads only CORAAL text transcript archives, not the audio. It wri
 After pushing this folder to a public GitHub repository, use the raw file URL in the notebook:
 
 ```text
-https://raw.githubusercontent.com/diegoperez956/homework7-coraal-data/main/coraal_input.txt
+https://raw.githubusercontent.com/papayuh/homework7-coraal-data/main/coraal_input.txt
 ```
 
 The repository needs to be public unless the notebook runtime has credentials to read the private raw file.
